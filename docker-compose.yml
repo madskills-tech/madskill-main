@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  mawsoaa-website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mawsoaa-website
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - HOST=0.0.0.0
+      - PORT=3000
+      # Backend API Configuration
+      - API_BASE_URL=${API_BASE_URL:-http://host.docker.internal:8000/api}
+      - API_ACCESS_TOKEN=${API_ACCESS_TOKEN:-}
+    restart: unless-stopped
+    networks:
+      - mawsoaa-network
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+networks:
+  mawsoaa-network:
+    driver: bridge
