@@ -26,8 +26,8 @@ const projects = [
   'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80',
 ]
 
-const whatsappLink = 'https://wa.me/971502177130?text=Hi, I need a quote for interior design'
-const phoneNumber = '+971502177130'
+const whatsappLink = 'https://wa.me/971545477877?text=Hi, I need a quote for interior design'
+const phoneNumber = '+971545477877'
 
 const scrollTo = (id: string) => {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -95,7 +95,7 @@ const scrollTo = (id: string) => {
               class="flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-4 md:py-3.5 bg-gray-100 text-gray-700 text-base md:text-sm font-semibold rounded-xl hover:bg-gray-200 active:bg-gray-200 transition-colors"
             >
               <UIcon name="i-lucide-phone" class="w-5 h-5" />
-              Call +971 50 217 7130
+              Call +971 54 547 7877
             </a>
           </div>
 
@@ -274,7 +274,7 @@ const scrollTo = (id: string) => {
             class="flex sm:flex-col items-center sm:justify-center gap-3 p-4 md:p-6 rounded-xl bg-gray-50 hover:bg-gray-100 active:bg-gray-100 transition-colors sm:text-center"
           >
             <UIcon name="i-lucide-phone" class="w-5 h-5 md:w-6 md:h-6 text-[#ED1C24]" />
-            <span class="font-medium text-sm md:text-base">+971 50 217 7130</span>
+            <span class="font-medium text-sm md:text-base">971 54 547 7877</span>
           </a>
           <a
             href="mailto:info@madskills.ae"
