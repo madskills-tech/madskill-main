@@ -1,7 +1,7 @@
 <script setup lang="ts">
-// Force light mode
+// Force dark mode
 const colorMode = useColorMode()
-colorMode.preference = 'light'
+colorMode.preference = 'dark'
 
 useHead({
   meta: [
