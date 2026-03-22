@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import featuredProjects from '~/data/projects.json'
+
 const services = [
   { icon: 'i-lucide-home', title: 'Interior Design', desc: 'Full-service interior architecture & spatial planning' },
   { icon: 'i-lucide-paint-bucket', title: 'Paint Works', desc: 'Premium wall finishes and decorative painting' },
@@ -17,7 +19,7 @@ const specializations = [
   { icon: 'i-lucide-utensils', title: 'Fine Dining', image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80' },
 ]
 
-const projects = [
+const galleryImages = [
   'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
   'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
   'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80',
@@ -130,6 +132,49 @@ const scrollTo = (id: string) => {
       </div>
     </section>
 
+    <!-- Featured Video Projects -->
+    <section class="py-16 md:py-24 bg-zinc-900">
+      <div class="px-4 sm:px-6 lg:px-12 max-w-[1400px] mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 md:mb-14 gap-4">
+          <div>
+            <h2 class="text-sm font-bold tracking-widest text-amber-500 uppercase mb-3">Featured Projects</h2>
+            <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold text-zinc-100 tracking-tight">Signature Spaces We've Built</h3>
+          </div>
+          <p class="text-zinc-500 text-sm font-light max-w-xs">Click any project to explore the full story behind the space.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          <NuxtLink
+            v-for="project in featuredProjects"
+            :key="project.slug"
+            :to="`/projects/${project.slug}`"
+            class="group relative flex flex-col rounded-2xl overflow-hidden border border-zinc-800 hover:border-amber-500/40 bg-zinc-950 transition-all duration-300 hover:-translate-y-1 shadow-xl shadow-black/20"
+          >
+            <div class="relative aspect-video overflow-hidden">
+              <video
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
+                autoplay muted loop playsinline
+                :src="project.video"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent" />
+              <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold bg-zinc-950/60 border border-zinc-700/60 text-amber-400 rounded-full backdrop-blur-sm uppercase tracking-widest">
+                <UIcon :name="project.categoryIcon" class="w-3 h-3" />
+                {{ project.category }}
+              </span>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h4 class="text-xl font-bold text-zinc-100 mb-2 group-hover:text-amber-400 transition-colors">{{ project.name }}</h4>
+              <p class="text-zinc-500 text-sm font-light leading-relaxed flex-1">{{ project.cardDescription }}</p>
+              <div class="flex items-center gap-2 mt-5 text-amber-400 text-sm font-semibold">
+                <span>View Project</span>
+                <UIcon name="i-lucide-arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </div>
+            </div>
+          </NuxtLink>
+        </div>
+      </div>
+    </section>
+
     <!-- Services -->
     <section id="services" class="py-16 md:py-24 bg-zinc-950 relative border-y border-zinc-900">
       <div class="px-4 sm:px-6 lg:px-12 max-w-[1400px] mx-auto">
@@ -206,7 +251,7 @@ const scrollTo = (id: string) => {
 
         <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
           <div
-            v-for="(img, i) in projects"
+            v-for="(img, i) in galleryImages"
             :key="i"
             class="group aspect-square rounded-2xl overflow-hidden relative"
           >
@@ -231,6 +276,7 @@ const scrollTo = (id: string) => {
             View Full Gallery on Instagram
           </a>
         </div>
+
       </div>
     </section>
 

@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "corner-barber-salon",
+    "name": "The Corner Barber Salon",
+    "tagline": "A premium barbershop experience — crafted for the modern gentleman.",
+    "category": "Men's Grooming",
+    "categoryIcon": "i-lucide-scissors",
+    "video": "/video/The_Corner_Barber_Salon_compressed.mp4",
+    "headline": "Where Precision Meets Style",
+    "description": [
+      "The Corner Barber Salon is an upscale grooming destination for men, designed to evoke the spirit of classic barbershops while embracing a bold, contemporary aesthetic. MAD Skills conceived every detail — from the custom barber stations to the editorial wall finishes — to deliver a space that feels both timeless and cutting-edge.",
+      "Dark walnut joinery, brushed brass fixtures, and rich leather upholstery define the interior language. Architectural lighting highlights the craft happening at every station, creating a stage-like atmosphere that elevates the entire client experience."
+    ],
+    "cardDescription": "A premium barbershop designed for the modern gentleman — classic meets contemporary.",
+    "projectType": "Men's Barber Salon",
+    "scope": "Full Fit-Out & Interior Design",
+    "services": ["Interior Design", "Gypsum Ceilings", "Lighting", "Custom Joinery", "Electrical", "Tiles"]
+  },
+  {
+    "slug": "lash-lab-salon",
+    "name": "Lash Lab Salon",
+    "tagline": "A sanctuary of beauty — designed to inspire confidence and indulgence.",
+    "category": "Women's Salon",
+    "categoryIcon": "i-lucide-sparkles",
+    "video": "/video/Lash_Lab_women_salon_compressed.mp4",
+    "headline": "A Sanctuary for Modern Beauty",
+    "description": [
+      "Lash Lab is a premium women's beauty salon crafted to deliver a serene, indulgent atmosphere that complements the artistry happening within. MAD Skills designed every inch with intentionality — layering soft rose-tinted lighting with clean-lined white cabinetry, bespoke treatment stations, and plush textures to create a setting that is luxuriously calm.",
+      "The spatial flow guides clients seamlessly from reception to treatment zones, fostering both privacy and an open, airy feel. Handpicked materials — natural stone surfaces, fluted glass panels, and velvet accent seating — bring warmth and refinement to every corner."
+    ],
+    "cardDescription": "A sanctuary of beauty crafted with layered lighting, natural stone, and plush textures.",
+    "projectType": "Women's Beauty Salon",
+    "scope": "Full Fit-Out & Interior Design",
+    "services": ["Interior Design", "Feature Lighting", "Custom Joinery", "Natural Stone", "Glass Works", "Velvet Finishes"]
+  },
+  {
+    "slug": "mydogtel",
+    "name": "Mydogtel",
+    "tagline": "A joyful, purpose-built space where pets and owners feel equally at home.",
+    "category": "Animal Grooming",
+    "categoryIcon": "i-lucide-paw-print",
+    "video": "/video/Mydogtel_start_of_journey_compressed.mp4",
+    "headline": "Where Every Pet Is a VIP",
+    "description": [
+      "Mydogtel marks the beginning of a new concept in premium pet grooming in the region. MAD Skills was tasked with designing a space that balances clinical hygiene standards with a warm, welcoming atmosphere — a place pets actually enjoy visiting, and owners feel proud to bring their companions.",
+      "The design features easy-to-clean, durable surface materials alongside playful colour accents, bespoke grooming stations at ergonomic heights, and thoughtfully zoned areas for different services. The result is a brand-forward environment that sets the tone for Mydogtel's future growth."
+    ],
+    "cardDescription": "A purpose-built pet grooming space where hygiene meets warmth and brand identity.",
+    "projectType": "Pet & Animal Grooming",
+    "scope": "Full Fit-Out & Brand Environment",
+    "services": ["Interior Design", "Plumbing", "Hygiene Surfaces", "Custom Stations", "Signage", "Lighting"]
+  }
+]
