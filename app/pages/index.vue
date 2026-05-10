@@ -268,7 +268,7 @@ const scrollTo = (id: string) => {
 
         <div class="text-center mt-10 md:mt-16">
           <a
-            href="https://instagram.com/skills.decor"
+            href="https://www.instagram.com/madskillsdecor/"
             target="_blank"
             class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-zinc-900 border border-zinc-800 text-zinc-300 text-sm font-bold rounded-full hover:bg-zinc-800 hover:text-amber-400 active:scale-95 transition-all shadow-xl shadow-black/20"
           >
@@ -377,7 +377,7 @@ const scrollTo = (id: string) => {
                     <a href="https://www.facebook.com/people/MAD-Skills-Interior-Design-LLC/61561138264876/" target="_blank" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-amber-400 hover:border-amber-400/50 transition-all">
                         <UIcon name="i-simple-icons-facebook" class="w-4 h-4" />
                     </a>
-                    <a href="https://instagram.com/skills.decor" target="_blank" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-amber-400 hover:border-amber-400/50 transition-all">
+                    <a href="https://www.instagram.com/madskillsdecor/" target="_blank" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-amber-400 hover:border-amber-400/50 transition-all">
                         <UIcon name="i-simple-icons-instagram" class="w-4 h-4" />
                     </a>
                     <a :href="whatsappLink" target="_blank" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-amber-400 hover:border-amber-400/50 transition-all">
