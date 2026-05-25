@@ -6,6 +6,8 @@
     "category": "Men's Grooming",
     "categoryIcon": "i-lucide-scissors",
     "video": "/video/The_Corner_Barber_Salon_compressed.mp4",
+    "heroImage": "",
+    "images": [],
     "headline": "Where Precision Meets Style",
     "description": [
       "The Corner Barber Salon is an upscale grooming destination for men, designed to evoke the spirit of classic barbershops while embracing a bold, contemporary aesthetic. MAD Skills conceived every detail — from the custom barber stations to the editorial wall finishes — to deliver a space that feels both timeless and cutting-edge.",
@@ -23,6 +25,8 @@
     "category": "Women's Salon",
     "categoryIcon": "i-lucide-sparkles",
     "video": "/video/Lash_Lab_women_salon_compressed.mp4",
+    "heroImage": "",
+    "images": [],
     "headline": "A Sanctuary for Modern Beauty",
     "description": [
       "Lash Lab is a premium women's beauty salon crafted to deliver a serene, indulgent atmosphere that complements the artistry happening within. MAD Skills designed every inch with intentionality — layering soft rose-tinted lighting with clean-lined white cabinetry, bespoke treatment stations, and plush textures to create a setting that is luxuriously calm.",
@@ -40,6 +44,8 @@
     "category": "Animal Grooming",
     "categoryIcon": "i-lucide-paw-print",
     "video": "/video/Mydogtel_start_of_journey_compressed.mp4",
+    "heroImage": "",
+    "images": [],
     "headline": "Where Every Pet Is a VIP",
     "description": [
       "Mydogtel marks the beginning of a new concept in premium pet grooming in the region. MAD Skills was tasked with designing a space that balances clinical hygiene standards with a warm, welcoming atmosphere — a place pets actually enjoy visiting, and owners feel proud to bring their companions.",
@@ -49,5 +55,41 @@
     "projectType": "Pet & Animal Grooming",
     "scope": "Full Fit-Out & Brand Environment",
     "services": ["Interior Design", "Plumbing", "Hygiene Surfaces", "Custom Stations", "Signage", "Lighting"]
+  },
+  {
+    "slug": "arabian-ranches-villa-renovation",
+    "name": "Arabian Ranches Villa Renovation",
+    "tagline": "Where contemporary elegance meets warm, liveable luxury — a villa transformed.",
+    "category": "Residential",
+    "categoryIcon": "i-lucide-home",
+    "video": "",
+    "heroImage": "/arabian-ranches-villa-renovation/2.png",
+    "images": [
+      "/arabian-ranches-villa-renovation/2.png",
+      "/arabian-ranches-villa-renovation/3.png",
+      "/arabian-ranches-villa-renovation/4.png",
+      "/arabian-ranches-villa-renovation/5.png",
+      "/arabian-ranches-villa-renovation/6.png",
+      "/arabian-ranches-villa-renovation/7.png",
+      "/arabian-ranches-villa-renovation/8.png",
+      "/arabian-ranches-villa-renovation/9.png",
+      "/arabian-ranches-villa-renovation/10.png",
+      "/arabian-ranches-villa-renovation/11.png",
+      "/arabian-ranches-villa-renovation/12.png",
+      "/arabian-ranches-villa-renovation/13.png",
+      "/arabian-ranches-villa-renovation/14.png",
+      "/arabian-ranches-villa-renovation/15.png",
+      "/arabian-ranches-villa-renovation/16.png",
+      "/arabian-ranches-villa-renovation/17.png"
+    ],
+    "headline": "Refined Living, Reimagined",
+    "description": [
+      "Nestled within one of Dubai's most coveted gated communities, this Arabian Ranches villa renovation stands as a showcase of refined residential transformation. MAD Skills was entrusted with a comprehensive interior overhaul — reimagining every space from structural layout and bespoke gypsum ceiling detailing to premium stone finishes and custom joinery. The brief was clear: elevate the villa to a world-class standard without sacrificing the warmth and comfort that makes it a true family home.",
+      "The design narrative draws on a sophisticated, restrained palette — warm ivories, soft beige tones, and deep charcoal accents — offset by feature walls in natural stone and statement lighting installations that shift the ambiance from morning brightness to evening intimacy. Open-plan living areas flow effortlessly into dining and kitchen spaces, each zone defined by bespoke furniture and curated finishes. The result is a residence that radiates quiet confidence — a space as beautiful to inhabit as it is to behold."
+    ],
+    "cardDescription": "A full luxury villa renovation in Arabian Ranches — contemporary refinement meets the warmth of a family home.",
+    "projectType": "Luxury Villa Renovation",
+    "scope": "Full Interior Renovation & Fit-Out",
+    "services": ["Interior Design", "Custom Joinery", "Gypsum Ceilings", "Natural Stone", "Feature Lighting", "Paint Works", "Tiles & Flooring", "Electrical"]
   }
 ]
