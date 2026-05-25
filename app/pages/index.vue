@@ -161,7 +161,7 @@ const scrollTo = (id: string) => {
                 v-else
                 :src="project.heroImage"
                 :alt="project.name"
-                class="w-full h-full object-contain bg-zinc-900 transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent" />
               <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold bg-zinc-950/60 border border-zinc-700/60 text-amber-400 rounded-full backdrop-blur-sm uppercase tracking-widest">
