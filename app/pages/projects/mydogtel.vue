@@ -113,7 +113,8 @@ useHead({
         <div class="grid sm:grid-cols-2 gap-6">
           <NuxtLink v-for="rel in relatedProjects" :key="rel.slug" :to="`/projects/${rel.slug}`"
             class="group relative aspect-video rounded-2xl overflow-hidden border border-zinc-800 hover:border-amber-500/40 transition-colors">
-            <video class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-90 transition-opacity duration-500 scale-100 group-hover:scale-105 duration-700" autoplay muted loop playsinline :src="rel.video" />
+            <video v-if="rel.video" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-90 transition-opacity duration-500 scale-100 group-hover:scale-105 duration-700" autoplay muted loop playsinline :src="rel.video" />
+            <img v-else :src="rel.heroImage" :alt="rel.name" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
             <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-transparent to-transparent" />
             <div class="absolute bottom-0 left-0 p-5">
               <span class="text-xs text-amber-400 font-bold uppercase tracking-widest mb-1 block">{{ rel.category }}</span>
