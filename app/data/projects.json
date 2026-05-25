@@ -7,6 +7,7 @@
     "categoryIcon": "i-lucide-scissors",
     "video": "/video/The_Corner_Barber_Salon_compressed.mp4",
     "heroImage": "",
+    "featuredImages": [],
     "images": [],
     "headline": "Where Precision Meets Style",
     "description": [
@@ -26,6 +27,7 @@
     "categoryIcon": "i-lucide-sparkles",
     "video": "/video/Lash_Lab_women_salon_compressed.mp4",
     "heroImage": "",
+    "featuredImages": [],
     "images": [],
     "headline": "A Sanctuary for Modern Beauty",
     "description": [
@@ -45,6 +47,7 @@
     "categoryIcon": "i-lucide-paw-print",
     "video": "/video/Mydogtel_start_of_journey_compressed.mp4",
     "heroImage": "",
+    "featuredImages": [],
     "images": [],
     "headline": "Where Every Pet Is a VIP",
     "description": [
@@ -63,9 +66,14 @@
     "category": "Residential",
     "categoryIcon": "i-lucide-home",
     "video": "",
-    "heroImage": "/arabian-ranches-villa-renovation/2.png",
+    "heroImage": "/arabian-ranches-villa-renovation/wa-1.jpeg",
+    "featuredImages": [
+      "/arabian-ranches-villa-renovation/wa-1.jpeg",
+      "/arabian-ranches-villa-renovation/wa-2.jpeg",
+      "/arabian-ranches-villa-renovation/wa-3.jpeg",
+      "/arabian-ranches-villa-renovation/wa-4.jpeg"
+    ],
     "images": [
-      "/arabian-ranches-villa-renovation/2.png",
       "/arabian-ranches-villa-renovation/4.png",
       "/arabian-ranches-villa-renovation/5.png",
       "/arabian-ranches-villa-renovation/6.png",

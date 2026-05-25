@@ -70,7 +70,7 @@ useHead({
     <!-- Hero Image -->
     <section class="relative pt-20 md:pt-20 h-[60vh] md:h-[75vh] overflow-hidden">
       <img
-        :src="project.images[0]"
+        :src="project.heroImage"
         :alt="project.name"
         class="absolute inset-0 w-full h-full object-cover"
       />
@@ -100,21 +100,14 @@ useHead({
               <p v-for="(para, i) in project.description" :key="i" class="text-zinc-400 leading-relaxed font-light text-base md:text-lg mb-4">{{ para }}</p>
             </div>
 
-            <!-- Featured image strip -->
+            <!-- Featured image strip (WhatsApp photos — not in gallery) -->
             <div class="columns-2 gap-3">
               <div
-                v-for="(img, i) in project.images.slice(1, 5)"
+                v-for="(img, i) in project.featuredImages"
                 :key="i"
-                class="group relative break-inside-avoid mb-3 rounded-xl overflow-hidden cursor-pointer border border-zinc-800 hover:border-amber-500/40 transition-colors"
-                @click="openLightbox(i + 1)"
+                class="group relative break-inside-avoid mb-3 rounded-xl overflow-hidden border border-zinc-800"
               >
-                <img :src="img" :alt="`${project.name} — photo ${i + 2}`" class="w-full h-auto block transition-transform duration-500 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
-                <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300" />
-                <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div class="w-10 h-10 rounded-full bg-black/60 backdrop-blur-sm flex items-center justify-center">
-                    <UIcon name="i-lucide-expand" class="w-5 h-5 text-white" />
-                  </div>
-                </div>
+                <img :src="img" :alt="`${project.name} — detail ${i + 1}`" class="w-full h-auto block opacity-90" />
               </div>
             </div>
           </div>
